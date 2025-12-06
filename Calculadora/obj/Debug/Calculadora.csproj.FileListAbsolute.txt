@@ -1,0 +1,11 @@
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\bin\Debug\Calculadora.exe.config
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\bin\Debug\Calculadora.exe
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\bin\Debug\Calculadora.pdb
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.SuggestedBindingRedirects.cache
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.Properties.Resources.resources
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.GenerateResource.cache
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.exe
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.pdb
+C:\Users\Adrian-Pc\OneDrive\Documents\Elec\Programa\Calculadora\Calculadora\obj\Debug\Calculadora.Calculadora.resources

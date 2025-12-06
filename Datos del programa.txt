@@ -1,0 +1,3 @@
+Se trata de una calculadora que busca ser minimalista, simple, directa, de bajos requisitos y de poco peso 
+
+-Codificado en C#
